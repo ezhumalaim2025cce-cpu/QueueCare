@@ -42,8 +42,7 @@ router.post("/", async (req, res) => {
       });
     }
 
-    const token =
-      "Q" + Date.now().toString().slice(-8);
+    const token = "Q" + Date.now();
 
     const appointment = await Appointment.create({
       token,

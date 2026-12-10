@@ -2,7 +2,9 @@
 import { useEffect, useState } from "react";
 import "./App.css";
 
-const API = "http://localhost:5000/api/appointments";
+const API = `${
+  import.meta.env.VITE_API_URL || "http://localhost:5000"
+}/api/appointments`;
 
 const navigation = [
   "Overview",
